@@ -21,11 +21,11 @@ Oriol de Dios Github account and responsability
 * GitHub: [orioldedios](https://github.com/orioldedios)
 
 Pablo Rovira Github account and responsability
-* Art.
+* Art (Spritesheets, Textures, Maps)
 * GitHub: [Rovii](https://github.com/Rovii)
 
 Jonathan Molina Prados Github account and responsability
-* Code (Getting Audio Files, UI, the Genre and the Technical Specifications.
+* Code (Audio Files, UI, Technical Specifications)
 * GitHub: [Jony635](https://github.com/Jony635)
 
 Carlos Gálvez Github account and responsability
