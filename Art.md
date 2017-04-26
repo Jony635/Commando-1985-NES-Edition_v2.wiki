@@ -1,8 +1,8 @@
-# Art Style
+The art style of the game is similar to that of other games of its time. The graphics are what nowadays would be considered pixel art, given the limited capacity of the 1985's Capcom console capacity. The color pallet available was used to its fullest extent, creating flashy colored sprites that caught the player's attention. 
 
-The art style of the game is based on the same art that the games of its time. As we can see, it's full of píxels with flashy colors that attract the player. The name of the game in USA is inspired by the film "Commando" (with Arnold Swatzenegger), and it's called like this to take advantage of the similar plot to promote the game better in that country.
+The name of the game in the US was inspired by the film "Commando" (starring Arnold Swatzenegger), in order to take advantage of the film's popularity to better promote the game and boost sales.
 
-All levels have a similar art style. There are four levels in each mission, but each mission repeats with exacly the same design than the others (they only change in terms of the dificulty and the places where we can find secret rooms or special power-ups). Some of them are a desert, a jungle or some other places made by humans like secret rooms or military bases.
+All levels have a similar art style. There are four levels in each mission, but each mission repeats with exactly the same design than the others (they only change in terms of the difficulty and the places where we can find secret rooms or special power-ups). Some of them are a desert, a jungle or some other places made by humans like secret rooms or military bases.
 
 The first level is just to learn the gameplay of the game, so it's kind of simple, with no more surprises than some secret rooms and the final bosses. The art style tries to simulate a jungle with red and brown colours.
 
@@ -21,7 +21,6 @@ Finally in the last area we can see, along the level, how we are not entering in
 You can check the map of this [level](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Sprites/Maps/CommandoArea4.png).
 
 # Sprites
-In order to get the sprites we used the program [SpriteTracer](http://spritedatabase.net/download). We exchanged some sprites with Gets(name);, another group from the class that was also doing Commando.
-
+In order to get the sprites, we first took screenshots of the game with the elements we wanted to extract, then used the program [SpriteTracer](http://spritedatabase.net/download) to isolate said elements into individual sprites. We exchanged some sprites with Gets(name);, another group from the class that was also doing Commando, in order to accelerate the whole process. Once we got all the individual sprites, we used the program [Paint.net](https://www.getpaint.net/) to put together the sprite sheets.
 
 You can check all of the sprites [here](https://github.com/Jony635/Commando-1985-NES-Edition/tree/master/Sprites).
