@@ -37,10 +37,10 @@ Carlos Gálvez Github account and responsability
 
 * [General Analysis](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/General-Analysis)
 
-* [Design](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Design)
+* [Design](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/Design)
 
-* [UI](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/User-Interfaces-(UI))
+* [UI](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/User-Interfaces-(UI))
 
-* [Audio](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Audio)
+* [Audio](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/Audio)
 
-* [Art](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Art)
+* [Art](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/Art)
