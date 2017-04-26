@@ -10,7 +10,7 @@ _Commando Logotype_
 
 # Game description
 
-This is a classic Capcom 80s arcade game. You are a soldier who must annihilate the enemy and rescue captives. Your weapons are a machine gun and grenades. The player takes control of a soldier named Super Joe, who starts by being dropped off in a jungle by a helicopter, and has to fight his way out singlehandedly, fending off a massive assault of enemy soldiers.
+This is a classic Capcom 80s arcade game. The player takes control of a soldier named Super Joe, who starts by being dropped off in a jungle by a helicopter, and has to fight his way out singlehandedly, fending off a massive assault of enemy soldiers and rescuing captives. Your weapons consist of a machine gun with unlimited shots and a limited supply of hand grenades that may be replenished by stealing from the enemy.
 
 ![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Home%20y%20Analysis/Commando%20Screenshot.png)  
 _Screenshot from the game_
