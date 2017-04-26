@@ -35,7 +35,7 @@ Carlos Gálvez Github account and responsability
 
 # Index
 
-* [General Analysis](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/General-Analysis)
+* [General Analysis](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/General-Analysis)
 
 * [Design](https://github.com/Jony635/Commando-1985-NES-Edition_v2/wiki/Design)
 
