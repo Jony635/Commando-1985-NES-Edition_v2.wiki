@@ -1,3 +1,45 @@
 # Flan Studio Project 1: Commando
 
 ![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Home%20y%20Analysis/Logo%20Flan%20Studios.PNG)
+
+# Game title
+
+![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Home%20y%20Analysis/CommandoLogo.png)  
+_Commando Logotype_
+
+# Game description
+
+This is a classic Capcom 80s arcade game. You are a soldier who must annihilate the enemy and rescue captives. Your weapons are a machine gun and grenades. The player takes control of a soldier named Super Joe, who starts by being dropped off in a jungle by a helicopter, and has to fight his way out singlehandedly, fending off a massive assault of enemy soldiers.
+
+![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Home%20y%20Analysis/Commando%20Screenshot.png)  
+_Screenshot from the game_
+
+# Members:
+Oriol de Dios Github account and responsability
+* Management.
+* GitHub: [orioldedios](https://github.com/orioldedios)
+
+Pablo Rovira Github account and responsability
+* Art.
+* GitHub: [Rovii](https://github.com/Rovii)
+
+Jonathan Molina Prados Github account and responsability
+* Code (Getting Audio Files, UI, the Genre and the Technical Specifications.
+* GitHub: [Jony635](https://github.com/Jony635)
+
+Carlos Gálvez Github account and responsability
+* QA Testing.
+* GitHub: [carlosgabe1998](https://github.com/carlosgabe1998)
+
+
+# Index
+
+* [General Analysis](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/General-Analysis)
+
+* [Design](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Design)
+
+* [UI](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/User-Interfaces-(UI))
+
+* [Audio](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Audio)
+
+* [Art](https://github.com/Jony635/Commando-1985-NES-Edition/wiki/Art)
