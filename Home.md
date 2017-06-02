@@ -17,7 +17,7 @@ _Screenshot from the game_
 
 # Members:
 Oriol de Dios Github account and responsability
-* Management.
+* Management & Art.
 * GitHub: [orioldedios](https://github.com/orioldedios)
 
 Jonathan Molina Prados Github account and responsability
