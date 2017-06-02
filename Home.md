@@ -20,10 +20,6 @@ Oriol de Dios Github account and responsability
 * Management.
 * GitHub: [orioldedios](https://github.com/orioldedios)
 
-Pablo Rovira Github account and responsability
-* Art (Spritesheets, Textures, Maps)
-* GitHub: [Rovii](https://github.com/Rovii)
-
 Jonathan Molina Prados Github account and responsability
 * Code (Audio Files, UI, Technical Specifications)
 * GitHub: [Jony635](https://github.com/Jony635)
