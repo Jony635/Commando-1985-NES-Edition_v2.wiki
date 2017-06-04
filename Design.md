@@ -16,7 +16,7 @@ The story begins when a helicopter drops the player in the middle of a jungle. I
 
 |Image|Name|Points|Description|Stages where it is found|
 |:---:|:---:|:---:|:---:|:---:|
-|![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Arte_UI/sprites/elements/enemies/enemy1.jpg?raw=true)|Common enemy|150|This is the common enemy troop that comes by foot and shoots you with a gun|1,2,3,4|
+|![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Arte_UI/sprites/elements/enemies/enemy1.jpg?raw=true)|Common enemy|150|This is the common enemy troop that comes at you by foot and shoots you with a gun|1,2,3,4|
 |![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Arte_UI/sprites/elements/enemies/boss.jpg?raw=true)|Shield boss enemy|150|This is an enemy very common at the end of each stage, it can only be defeated with granades (he protects himself with a shield) and surrenders if all his allies die.|1,3,4|
 |![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Arte_UI/sprites/elements/enemies/boss%20run.png?raw=true)|Runner boss enemy|150|This is an enemy very common at the end of each stage, it runs very fast, resists more than the common enemies and is a melee soldier.|1,3,4|
 |![](https://github.com/Jony635/Commando-1985-NES-Edition/blob/master/Wiki/Arte_UI/sprites/elements/enemies/car%20enemy.jpg?raw=true)|Front car enemy|150|This enemy is in a car and approaches at the same time that shoots at you|2|
